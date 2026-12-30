@@ -110,8 +110,10 @@ docs/               plan and architecture
 
 Merging a change that ships (a `feat` or `fix` in `app/`) publishes a release: `.github/workflows/release.yml` builds the signed APK and attaches it to a GitHub Release. The signing key and the Firebase API key live outside the repo; the workflow reads them from five repository secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD` and `FIREBASE_API_KEY`. Run the workflow by hand with "build only" to test the build and the signing without publishing.
 
-## Credits
+## Licence and credits
 
+- Code: [MIT](LICENSE). The map data, map styles and fonts keep their own licences.
 - Map and places: [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, drawn with [MapLibre](https://maplibre.org) and [OpenFreeMap](https://openfreemap.org) tiles; search by Nominatim, roads by [OSRM](https://project-osrm.org).
+- Map styles: adapted from OpenMapTiles' Positron and Dark Matter, under [BSD 3-Clause and CC BY 4.0](scripts/map_style/LICENSE.md).
 - Fonts: Barlow, Barlow Semi Condensed, Anek Tamil and Noto Sans Sinhala, under the SIL Open Font License.
 - The screens above are the app's own, rendered from its code with made-up rides and buses. The map in them is a drawing of a made-up town, not a real map.
